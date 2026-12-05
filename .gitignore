@@ -1,0 +1,9 @@
+# 本地密钥，绝不提交
+.env
+
+# 运行产物
+out/
+
+# Python
+__pycache__/
+*.pyc
